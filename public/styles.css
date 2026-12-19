@@ -149,6 +149,15 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
   .portfolio-card:last-child { grid-column: 1 / -1; max-width: calc(50% - 10px); }
 }
 @media (max-width: 650px) {
+  .hero { min-height: 0; }
+  .hero-visual { max-width: 285px; padding: 12px 12px 22px 18px; }
+  .portrait-frame { height: 285px; }
+  .portrait-monogram { font-size: 76px; }
+  .portrait-label { margin-top: 14px; font-size: 8px; letter-spacing: .15em; }
+  .portrait-caption { margin-top: 13px; }
+  .portrait-caption strong { font-size: 14px; }
+  .floating-card { right: -12px; bottom: 76px; gap: 7px; padding: 9px 11px; font-size: 10px; }
+  .floating-star { font-size: 18px; }
   html { scroll-padding-top: 72px; }
   .site-header { min-height: 70px; }
   .menu-toggle { display: block; }
