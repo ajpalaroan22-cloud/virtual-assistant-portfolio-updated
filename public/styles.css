@@ -182,3 +182,57 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
   .contact-actions { flex-direction: column; gap: 17px; }
   footer { flex-direction: column; text-align: center; }
 }
+
+
+/* Alignment correction: keep the portrait composition on one shared axis. */
+.hero-visual {
+  max-width: 425px;
+  padding: 18px 18px 24px;
+}
+.portrait-backdrop {
+  inset: 0 0 58px 0;
+  transform: none;
+}
+.portrait-frame {
+  width: 100%;
+}
+.floating-card {
+  position: relative;
+  right: auto;
+  bottom: auto;
+  z-index: 2;
+  width: max-content;
+  max-width: calc(100% - 12px);
+  margin: -24px 0 0 auto;
+}
+.portrait-caption {
+  margin: 17px 0 0 0;
+}
+@media (max-width: 650px) {
+  .hero-visual {
+    width: 100%;
+    max-width: 330px;
+    padding: 12px 12px 20px;
+    margin-inline: auto;
+  }
+  .portrait-backdrop {
+    inset: 0 0 58px 0;
+    transform: none;
+  }
+  .portrait-frame {
+    height: 330px;
+    width: 100%;
+  }
+  .portrait-monogram { font-size: 76px; }
+  .floating-card {
+    right: auto;
+    bottom: auto;
+    margin: -22px 0 0 auto;
+    padding: 9px 12px;
+    font-size: 10px;
+  }
+  .portrait-caption {
+    margin: 16px 0 0 0;
+    align-items: center;
+  }
+}
