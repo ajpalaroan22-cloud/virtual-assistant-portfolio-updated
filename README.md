@@ -4,9 +4,9 @@ A responsive, feminine-neutral starter portfolio for a beginner General Virtual 
 
 ## Before publishing
 Replace these placeholders in `index.html`:
-- `YOUR NAME` and `Your Name`
-- `YOUR-EMAIL@example.com`
-- `YOUR-INSTAGRAM`
+- `Andrea Jane Palaroan` and `Andrea Jane Palaroan`
+- `palaroanandreajane@gmail.com`
+- `https://www.instagram.com/aeadrei?knvt=MTVyZzdrNDR1aHdhMQ%3D%3D&utm_source=qr`
 
 Review every service and tool listed. Remove anything you are not yet comfortable offering or using. Sample work is explicitly labeled as practice work, not client work.
 
