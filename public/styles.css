@@ -435,3 +435,30 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
   .schedule-project-notes { grid-template-columns: 1fr; }
   .schedule-table { min-width: 650px; }
 }
+
+
+/* On-site email and inbox management practice project */
+.email-project { background: var(--paper); }
+.email-project-meta { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 22px; }
+.email-project-meta span { flex: 1 1 190px; padding: 13px 15px; background: var(--ivory); border: 1px solid var(--line); color: var(--muted); font-size: 10px; }
+.email-project-meta strong { display: block; margin-bottom: 3px; color: var(--mauve); font-size: 8px; letter-spacing: .12em; text-transform: uppercase; }
+.email-label-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.email-label-grid article { display: flex; align-items: flex-start; gap: 14px; padding: 17px 18px; background: var(--ivory); border: 1px solid var(--line); }
+.email-label-number { display: grid; place-items: center; flex: 0 0 34px; width: 34px; height: 34px; border: 1px solid var(--rose); border-radius: 50%; color: var(--mauve); font: 15px var(--serif); }
+.email-label-grid h3 { margin: 0; font: 500 18px var(--serif); }
+.email-label-grid p { margin: 3px 0; color: var(--espresso); font-size: 10px; font-weight: 600; }
+.email-label-grid small { color: var(--muted); font-size: 9px; }
+.email-project-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 20px; }
+.email-project-notes > div { padding: 22px 24px; background: var(--ivory); border: 1px solid var(--line); }
+.email-project-notes h3 { margin: 0 0 10px; font: 500 20px var(--serif); }
+.email-project-notes ul { margin: 0; padding-left: 17px; color: var(--muted); font-size: 10.5px; }
+.email-project-notes li { padding: 3px 0; }
+.email-project-outcome { background: #F0E3E0 !important; }
+.email-project-outcome > strong, .email-disclaimer > strong { color: var(--mauve); font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
+.email-project-outcome p, .email-disclaimer p { margin: 9px 0 0; color: var(--muted); font-size: 10.5px; }
+.email-project-outcome .email-tools { margin-top: 15px; color: var(--espresso); font-size: 9px; }
+.email-project-outcome .email-tools b { color: var(--mauve); }
+.email-disclaimer { margin-top: 18px; padding: 19px 22px; background: #F0E3E0; border-left: 3px solid var(--rose); }
+@media (max-width: 650px) {
+  .email-label-grid, .email-project-notes { grid-template-columns: 1fr; }
+}
