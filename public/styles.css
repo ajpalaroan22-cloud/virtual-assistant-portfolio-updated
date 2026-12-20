@@ -349,3 +349,18 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Desktop hero portrait alignment correction */
+@media (min-width: 651px) {
+  .hero-visual {
+    padding: 18px 18px 36px 18px;
+  }
+  .portrait-backdrop {
+    inset: 18px 0 48px 18px;
+    transform: none;
+  }
+  .portrait-frame {
+    width: 100%;
+  }
+}
