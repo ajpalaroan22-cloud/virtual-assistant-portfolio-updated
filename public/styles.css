@@ -404,3 +404,6 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
     margin: 16px auto 0;
   }
 }
+
+
+.sample-link{display:inline-block;margin-top:16px;color:#986d76;font-size:11px;font-weight:700;border-bottom:1px solid #d8b7ba;padding-bottom:3px;transition:color .2s,border-color .2s}.sample-link:hover{color:#59484d;border-color:#59484d}.sample-link:focus-visible{outline:2px solid #986d76;outline-offset:4px}
