@@ -552,3 +552,32 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
 @media(max-width:650px) {
   .agency-research-grid, .research-findings-grid, .research-project-notes, .research-references ul { grid-template-columns:1fr; }
 }
+
+
+/* Combined general VA support practice sample */
+.sample-support { display:flex; flex-direction:column; justify-content:center; gap:12px; padding:22px; background:#F0E3E0; color:var(--espresso); }
+.sample-support h4 { margin:0; font:500 23px var(--serif); }
+.support-preview-list { display:grid; gap:8px; color:var(--muted); font-size:10px; }
+.va-support-project { background:var(--ivory); }
+.va-support-meta { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:22px; }
+.va-support-meta span { flex:1 1 190px; padding:13px 15px; background:var(--paper); border:1px solid var(--line); color:var(--muted); font-size:10px; }
+.va-support-meta strong { display:block; margin-bottom:3px; color:var(--mauve); font-size:8px; letter-spacing:.12em; text-transform:uppercase; }
+.va-support-block { margin-top:18px; padding:22px; background:var(--paper); border:1px solid var(--line); }
+.va-support-heading > span { color:var(--mauve); font-size:8px; font-weight:700; letter-spacing:.12em; }
+.va-support-heading h3 { margin:5px 0; font:500 23px var(--serif); }
+.va-support-heading p { margin:0 0 15px; color:var(--muted); font-size:10.5px; }
+.va-support-caption { margin:10px 0 0; color:var(--muted); font-size:9px; }
+.va-status { display:inline-block; padding:3px 7px; border-radius:10px; font-size:8px; white-space:nowrap; }
+.va-new { background:#dcecf7; color:#456b86; }
+.va-pending { background:#f8e7d2; color:#916337; }
+.va-progress { background:#f8efc9; color:#88742c; }
+.va-complete { background:#dceede; color:#4e7855; }
+.va-support-outcome { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:18px; }
+.va-support-outcome > div { padding:21px 23px; background:var(--paper); border:1px solid var(--line); }
+.va-support-outcome h3 { margin:0 0 9px; font:500 20px var(--serif); }
+.va-support-outcome ul { margin:0; padding-left:17px; color:var(--muted); font-size:10.5px; }
+.va-support-outcome li { padding:3px 0; }
+.va-support-disclaimer { background:#F0E3E0 !important; }
+.va-support-disclaimer strong { color:var(--mauve); font-size:9px; letter-spacing:.12em; text-transform:uppercase; }
+.va-support-disclaimer p { margin:9px 0 0; color:var(--muted); font-size:10.5px; }
+@media(max-width:650px) { .va-support-outcome { grid-template-columns:1fr; } }
